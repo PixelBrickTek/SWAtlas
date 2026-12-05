@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261012-nordic">
+  <link rel="stylesheet" href="style.css?v=20261206">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,7 +28,7 @@
     "name": "SWAtlas",
     "operatingSystem": "iOS, iPadOS",
     "applicationCategory": "UtilitiesApplication",
-    "description": "A radio companion with shortwave schedules, location-aware World Airband and World FM references, alerts, maps, Signal Tools, on-device transcription, and offline translation.",
+    "description": "A radio companion with shortwave schedules, location-aware World Airband and World FM references, alerts, maps, Signal Tools with SSTV decoding, on-device transcription, and offline translation.",
     "url": "https://pixelbricktek.github.io/SWAtlas/",
     "downloadUrl": "https://apps.apple.com/app/swatlas-shortwave-explorer/id6761421523"
   }
@@ -58,6 +58,7 @@
           <a href="#live-tools" class="top-anchor-link">Broadcast Alerts</a>
           <a href="#signal-tools" class="top-anchor-link">Signal Tools</a>
           <a href="#experience" class="top-anchor-link">Inside the App</a>
+          <a href="blog/" class="top-anchor-link">Blog</a>
           <a href="https://apps.apple.com/app/swatlas-shortwave-explorer/id6761421523" class="download-link" target="_blank" rel="noopener noreferrer">App Store </a>
         </div>
       </div>
@@ -259,7 +260,7 @@
             
             <h2>From raw tones<br><em>to readable signals.</em></h2>
           </div>
-          <p class="reveal">Open the Rig screen to check NOAA Space Weather, receive Radiofax images, decode Morse and RTTY, transcribe and translate spoken broadcasts on device, or record and enhance radio audio while keeping the original.</p>
+          <p class="reveal">Open the Rig screen to check NOAA Space Weather, receive Radiofax images, decode Morse, RTTY, and SSTV, transcribe and translate spoken broadcasts on device, or record and enhance radio audio while keeping the original.</p>
         </div>
 
         <div class="signal-tools-grid">
@@ -311,6 +312,23 @@
             <figure class="signal-tool-visual signal-tool-visual-rtty">
               <img src="signal3.webp?v=20261014-images" alt="RTTY Decoder ready to listen with mark, space, shift, and baud readouts" width="1179" height="2556" loading="lazy" decoding="async" onerror="this.closest('.signal-tool-visual').classList.add('is-missing'); this.remove();">
               <figcaption><strong>RTTY Decoder</strong></figcaption>
+            </figure>
+          </article>
+
+          <article class="signal-tool-card reveal">
+            <div class="signal-tool-copy">
+              <div class="card-kicker">SSTV</div>
+              <h3>Receive pictures through radio audio.</h3>
+              <p>SSTV, or slow-scan television, sends pictures as a series of tones. Play the signal through your receiver and watch SWAtlas rebuild the image line by line.</p>
+              <ul class="signal-tool-points">
+                <li><strong>Detect the SSTV mode automatically or select one manually</strong></li>
+                <li><strong>Review the received image, save it to the on-device archive, or export a PNG</strong></li>
+              </ul>
+              <a class="text-button" href="signaltools.html#sstv">Learn to decode SSTV</a>
+            </div>
+            <figure class="signal-tool-visual">
+              <img src="sstv-decoder.webp" alt="SWAtlas SSTV Decoder with Start Listening, a Live Image area, and Auto Detect selected" width="1179" height="2556" loading="lazy" decoding="async">
+              <figcaption><strong>SSTV Decoder</strong></figcaption>
             </figure>
           </article>
 
@@ -398,7 +416,7 @@
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="17" aria-label="Enlarge Archive Insights screenshot"><img src="f16.webp?v=20261014-images" alt="Reception archive highlights and monthly listening activity" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Archive Insights</figcaption></figure>
             <figure class="screen-card" role="button" tabindex="0" data-index="18" aria-label="Enlarge Reception Card screenshot"><img src="f8.webp?v=20261014-images" alt="NHK Radio Japan reception card with station photo, rating, and signed QR code" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Reception Card</figcaption></figure>
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="19" aria-label="Enlarge QSL Reader screenshot"><img src="f14.webp?v=20261014-images" alt="QSL Reader showing a verified reception card signature and score" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>QSL Reader</figcaption></figure>
-            <figure class="screen-card" role="button" tabindex="0" data-index="20" aria-label="Enlarge Rig &amp; Signal Tools screenshot"><img src="f9.webp?v=20261014-images" alt="Rig screen with six Signal Tools and Airband and FM Radio references" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Rig &amp; Signal Tools</figcaption></figure>
+            <figure class="screen-card" role="button" tabindex="0" data-index="20" aria-label="Enlarge Rig &amp; Signal Tools screenshot"><img src="f9.webp?v=20261014-images" alt="Rig screen with Signal Tools and Airband and FM Radio references" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Rig &amp; Signal Tools</figcaption></figure>
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="21" aria-label="Enlarge Space Weather screenshot"><img src="signal6.webp?v=20261014-images" alt="NOAA Space Weather scales and D-RAP global radio absorption map" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Space Weather</figcaption></figure>
             <figure class="screen-card" role="button" tabindex="0" data-index="22" aria-label="Enlarge Space Weather Trends screenshot"><img src="f13.webp?v=20261014-images" alt="Space Weather charts for planetary Kp, GOES X-ray, and solar flux" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Space Weather Trends</figcaption></figure>
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="23" aria-label="Enlarge Radio Blackout Status screenshot"><img src="f19.webp?v=20261014-images" alt="SWAtlas NOAA status showing R0 and no radio blackout" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Radio Blackout Status</figcaption></figure>
@@ -408,7 +426,8 @@
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="27" aria-label="Enlarge Weatherfax Schedules screenshot"><img src="radiofax-schedule-select-broadcast.webp?v=20261014-images" alt="World Weatherfax schedule with station frequencies, timelines, and upcoming broadcasts" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Weatherfax Schedules</figcaption></figure>
             <figure class="screen-card" role="button" tabindex="0" data-index="28" aria-label="Enlarge Morse Decoder screenshot"><img src="signal2.webp?v=20261014-images" alt="Morse Decoder ready to listen with automatic tone and speed enabled" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Morse Decoder</figcaption></figure>
             <figure class="screen-card screen-card-raised" role="button" tabindex="0" data-index="29" aria-label="Enlarge RTTY Decoder screenshot"><img src="signal3.webp?v=20261014-images" alt="RTTY Decoder ready to listen with mark, space, shift, and baud readouts" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>RTTY Decoder</figcaption></figure>
-            <figure class="screen-card" role="button" tabindex="0" data-index="30" aria-label="Enlarge Settings screenshot"><img src="f15.webp?v=20261014-images" alt="SWAtlas display, language, map, search, and time settings" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Settings</figcaption></figure>
+            <figure class="screen-card" role="button" tabindex="0" data-index="30" aria-label="Enlarge SSTV Decoder screenshot" aria-describedby="sstv-screen-description"><img src="sstv-decoder.webp" alt="SWAtlas SSTV Decoder with Start Listening, a Live Image area, and Auto Detect selected" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption class="screen-caption-detailed"><strong>SSTV Decoder</strong><small id="sstv-screen-description">Rebuild pictures from radio audio, one line at a time.</small></figcaption></figure>
+            <figure class="screen-card" role="button" tabindex="0" data-index="31" aria-label="Enlarge Settings screenshot"><img src="f15.webp?v=20261014-images" alt="SWAtlas display, language, map, search, and time settings" width="1179" height="2556" loading="lazy" decoding="async" draggable="false"><figcaption>Settings</figcaption></figure>
           </div>
         </div>
       </section>
@@ -426,7 +445,7 @@
           <article class="feature-card reveal"><h3>Maps, distance, and daylight</h3><p>Explore transmitter locations, approximate distance, and local daylight context.</p></article>
           <article class="feature-card reveal"><h3>Saved Logs and Archive Insights</h3><p>Keep ratings and notes, then review reception history by station, country, date, or distance.</p></article>
           <article class="feature-card reveal"><h3>Rig profiles and recovery</h3><p>Manage radio setups and recover equipment references found only in archived logs.</p></article>
-          <article class="feature-card reveal"><h3>Six Signal Tools</h3><p>Check Space Weather, decode Radiofax, Morse, and RTTY, transcribe speech, or record cleaner audio.</p></article>
+          <article class="feature-card reveal"><h3>Seven Signal Tools</h3><p>Check Space Weather, decode Radiofax, Morse, RTTY, and SSTV, transcribe speech, or record cleaner audio.</p></article>
           <article class="feature-card reveal"><h3>Radiofax schedules and Auto Start</h3><p>Choose worldwide broadcasts, receive an alert, and prepare timed Radiofax reception.</p></article>
           <article class="feature-card reveal"><h3>Data export and import</h3><p>Back up Saved Logs, settings, alerts, rigs, and Signal Tool archives in a .swatlasbackup package.</p></article>
           <article class="feature-card reveal"><h3>World Airband reference</h3><p>Browse airport communication frequencies with nearby airports placed first when location access is available.</p></article>
@@ -449,7 +468,7 @@
     <footer class="site-footer">
       <a href="#top" class="top-brand"><span class="brand-mark"><img src="ico.png?v=20261014-images" alt=""></span><span>SWAtlas</span></a>
       <p>© 2026 PixelBrick. All rights reserved.</p>
-      <div><a href="privacy-policy.html">Privacy Policy</a><a href="#top">Back to top</a></div>
+      <div><a href="blog/">Blog</a><a href="privacy-policy.html">Privacy Policy</a><a href="#top">Back to top</a></div>
     </footer>
   </div>
 
@@ -458,7 +477,7 @@
     <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous screenshot">‹</button>
     <div class="lightbox-stage">
       <img src="main.webp?v=20261014-images" alt="SWAtlas frequency search showing BBC stations" id="lightbox-image">
-      <div class="lightbox-caption"><span id="lightbox-count">01 / 31</span><strong id="lightbox-title">Frequency Search</strong><small>Click the image to zoom</small></div>
+      <div class="lightbox-caption"><span id="lightbox-count">01 / 32</span><strong id="lightbox-title">Frequency Search</strong><small>Click the image to zoom</small></div>
     </div>
     <button class="lightbox-nav lightbox-next" type="button" aria-label="Next screenshot">›</button>
   </div>
@@ -562,7 +581,7 @@
     const galleryItems = screenCards.map(card => ({
       src: card.querySelector('img').getAttribute('src'),
       alt: card.querySelector('img').getAttribute('alt'),
-      title: card.querySelector('figcaption').textContent.replace(/^\d+\s*/, '').trim()
+      title: (card.querySelector('figcaption strong') ?? card.querySelector('figcaption')).textContent.replace(/^\d+\s*/, '').trim()
     }));
     let activeImage = 0;
     let pointerStart = 0;

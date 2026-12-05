@@ -216,6 +216,9 @@ em { font-style: normal; font-weight: inherit; color: var(--olive); }
 .screen-card img { width: 100%; aspect-ratio: 1179/2556; object-fit: cover; object-position: top; border-radius: 18px; border: 1px solid #cad1bf; pointer-events: none; }
 .screen-card figcaption { display: flex; align-items: center; gap: 14px; padding: 17px 2px 0; font-size: 17px; }
 .screen-card figcaption span { color: var(--olive); font: 17px monospace; }
+.screen-card .screen-caption-detailed { display: grid; gap: 3px; }
+.screen-caption-detailed strong { font-weight: inherit; }
+.screen-caption-detailed small { color: var(--muted); font-size: 15px; line-height: 1.5; }
 .screen-card:hover img { border-color: var(--olive); }
 .lightbox-open { overflow: hidden; }
 .gallery-lightbox { position: fixed; inset: 0; z-index: 200; display: grid; grid-template-columns: 54px minmax(0,1fr) 54px; align-items: center; gap: 10px; padding: 32px; background: rgba(22,28,22,.97); opacity: 0; visibility: hidden; }

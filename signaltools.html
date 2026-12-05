@@ -5,28 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f6f5f0">
   <title>Signal Tools Guide — SWAtlas</title>
-  <meta name="description" content="A beginner-friendly guide to SWAtlas Signal Tools: radio recording, space weather, Radiofax, Morse, RTTY, and offline Whisper transcription.">
+  <meta name="description" content="A beginner-friendly guide to SWAtlas Signal Tools: radio recording, space weather, Radiofax, Morse, RTTY, SSTV, and offline Whisper transcription.">
   <link rel="canonical" href="https://pixelbricktek.github.io/SWAtlas/signaltools.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Signal Tools Guide — SWAtlas">
-  <meta property="og:description" content="Learn how to use Space Weather, Radiofax, Morse, RTTY, Whisper Transcriber, and Smart Radio Recorder in SWAtlas.">
+  <meta property="og:description" content="Learn how to use Space Weather, Radiofax, Morse, RTTY, SSTV, Whisper Transcriber, and Smart Radio Recorder in SWAtlas.">
   <meta property="og:image" content="https://pixelbricktek.github.io/SWAtlas/og.png?v=20261014-images">
   <meta property="og:url" content="https://pixelbricktek.github.io/SWAtlas/signaltools.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Signal Tools Guide — SWAtlas">
-  <meta name="twitter:description" content="A beginner-friendly guide to all six SWAtlas Signal Tools.">
+  <meta name="twitter:description" content="A beginner-friendly guide to all seven SWAtlas Signal Tools.">
   <meta name="twitter:image" content="https://pixelbricktek.github.io/SWAtlas/og.png?v=20261014-images">
   <link rel="icon" type="image/png" href="ico.png?v=20261014-images">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261012-nordic">
+  <link rel="stylesheet" href="style.css?v=20261206">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "SWAtlas Signal Tools Guide",
-    "description": "A beginner-friendly guide to Space Weather, Radiofax, Morse, RTTY, Whisper Transcriber, and Smart Radio Recorder.",
+    "description": "A beginner-friendly guide to Space Weather, Radiofax, Morse, RTTY, SSTV, Whisper Transcriber, and Smart Radio Recorder.",
     "author": {"@type": "Organization", "name": "PixelBrick"},
     "mainEntityOfPage": "https://pixelbricktek.github.io/SWAtlas/signaltools.html"
   }
@@ -51,6 +51,7 @@
           <a href="#radiofax">Radiofax</a>
           <a href="#morse">Morse</a>
           <a href="#rtty">RTTY</a>
+          <a href="#sstv">SSTV</a>
           <a href="#whisper">Whisper</a>
           <a href="#smart-recorder">Smart Recorder</a>
           <a href="#space-weather">Space Weather</a>
@@ -65,9 +66,9 @@
     <section class="help-section-intro" aria-labelledby="choose-tool-title">
       <div>
         
-        <h1 id="choose-tool-title">Six tools, each built for a different signal.</h1>
+        <h1 id="choose-tool-title">Seven tools, each built for a different signal.</h1>
       </div>
-      <p>Clean up noisy radio recordings, see how space weather may affect reception, receive Radiofax charts, decode Morse and RTTY, and turn spoken broadcasts into searchable, translated text with Whisper.</p>
+      <p>Clean up noisy radio recordings, see how space weather may affect reception, receive Radiofax charts, decode Morse, RTTY, and SSTV, and turn spoken broadcasts into searchable, translated text with Whisper.</p>
     </section>
 
     <article class="help-tool" id="radiofax" aria-labelledby="radiofax-title">
@@ -251,6 +252,52 @@
       </div>
     </article>
 
+    <article class="help-tool" id="sstv" aria-labelledby="sstv-title">
+      <figure class="help-tool-media">
+        <img src="sstv-decoder.webp" alt="SWAtlas SSTV Decoder with Start Listening, a Live Image area, and Auto Detect selected" width="1179" height="2556" loading="lazy" decoding="async">
+        <figcaption><strong>SSTV Decoder</strong></figcaption>
+      </figure>
+      <div class="help-tool-content">
+        <div class="help-tool-label">SSTV</div>
+        <h2 id="sstv-title">Build a picture from radio tones.</h2>
+        <p class="help-lead">Slow-scan television sends still pictures over radio. The pitches in the audio carry the brightness or color information for each line. SSTV Decoder reads that audio and draws the picture as it arrives.</p>
+
+        <div class="help-simple-explanation">
+          Your radio receives the signal. SWAtlas listens to the radio speaker through the iPhone microphone or a compatible external audio input. Decoding and image review work on device, including offline.
+        </div>
+
+        <section class="help-test-card" aria-labelledby="sstv-test-title">
+          <div class="help-test-heading">
+            <div><h3 id="sstv-test-title">Practice with an SSTV recording</h3></div>
+            <a class="help-video-button" href="https://ariss-usa.org/ARISS_SSTV/Fram2Test/" target="_blank" rel="noopener noreferrer">Open ARISS samples <span aria-hidden="true">↗</span></a>
+          </div>
+          <p>Play a Robot 36 sample from ARISS on another device. Start listening in SWAtlas before you press play so the decoder hears the mode header. Keep the speaker at a comfortable volume and watch the picture form in Live Image.</p>
+        </section>
+
+        <section class="help-copy-block" aria-labelledby="sstv-steps">
+          <h3 id="sstv-steps">Receive and save a picture</h3>
+          <ol class="help-step-list">
+            <li><strong>Open Rig, then Signal Tools, then SSTV Decoder.</strong> Allow microphone access if the app asks for it.</li>
+            <li><strong>Leave SSTV Mode on Auto Detect to start.</strong> Tap Start Listening before the tones begin when you can.</li>
+            <li><strong>Watch Live Image.</strong> It fills as lines are decoded. Keep the tuning and audio level steady throughout the transmission.</li>
+            <li><strong>Tap Stop Listening once the picture is complete.</strong> If there is an image, review it and choose Save Image to keep it in the SSTV Archive. Use Export PNG to keep a separate copy or share it.</li>
+          </ol>
+        </section>
+
+        <section class="help-copy-block" aria-labelledby="sstv-modes">
+          <h3 id="sstv-modes">Auto Detect and supported modes</h3>
+          <p>Auto Detect listens for the opening VIS header, which identifies the mode. If that header is missed, the decoder can try to recover using the timing of the line sync tones. When you know the sender’s mode, selecting it manually can help you start with the right settings. A signal that fades or starts partway through can leave a partial image.</p>
+          <dl class="help-readout-grid">
+            <div><dt>Robot</dt><dd>36 and 72</dd></div>
+            <div><dt>Martin</dt><dd>M1 and M2</dd></div>
+            <div><dt>Scottie</dt><dd>S1, S2, and DX</dd></div>
+            <div><dt>PD</dt><dd>PD50, PD90, PD120, PD160, PD180, PD240, and PD290</dd></div>
+            <div><dt>Wraase</dt><dd>SC2-180</dd></div>
+          </dl>
+        </section>
+      </div>
+    </article>
+
     <article class="help-tool help-tool--reverse" id="whisper" aria-labelledby="whisper-title">
       <figure class="help-tool-media help-tool-media--whisper">
         <img src="signal4.webp?v=20261014-images" alt="Whisper Transcriber preparing its on-device model before transcription" width="1179" height="2556" loading="lazy" decoding="async">
@@ -259,7 +306,7 @@
       <div class="help-tool-content">
         <div class="help-tool-label">Whisper</div>
         <h2 id="whisper-title">Hear a distant language. Read it in yours.</h2>
-        <p class="help-lead">The first three Signal Tools decode specialist radio modes. Whisper is different: it helps you explore and understand spoken shortwave broadcasts. It turns speech in another language into a transcript, then translates that text into the language you choose.</p>
+        <p class="help-lead">Whisper helps you explore and understand spoken shortwave broadcasts. It turns speech in another language into a transcript, then translates that text into the language you choose.</p>
 
         <div class="help-simple-explanation">
           
@@ -366,6 +413,11 @@
           <p>Use it for the fast, continuous two-pitch sound of radio teletype.</p>
         </article>
         <article class="help-compare-card">
+          <span>SSTV</span>
+          <h3>Picture tones → still image</h3>
+          <p>Use it to receive still pictures from an SSTV transmission, including signals from amateur stations or satellites.</p>
+        </article>
+        <article class="help-compare-card">
           <span>WHISPER</span>
           <h3>Spoken broadcast &rarr; transcript + translation</h3>
           <p>Use it to understand voice broadcasts in another language and keep both versions in your archive.</p>
@@ -402,6 +454,10 @@
           <p>Keep automatic sync enabled, wait for the station’s start sequence when possible, and avoid changing tuning or moving the phone while the image is being received.</p>
         </details>
         <details>
+          <summary>The SSTV image has bands, odd colors, or missing lines.</summary>
+          <p>Check that the decoder matches the sender’s mode and listen from before the opening tones. Use a steady, undistorted audio level. Fading or a late start can leave gaps in the received image.</p>
+        </details>
+        <details>
           <summary>Automatic detection keeps changing.</summary>
           <p>The tool may be hearing several signals at once. Narrow the radio filter if available, tune so the wanted signal is strongest, and lower the volume if the speaker sounds harsh or clipped.</p>
         </details>
@@ -419,7 +475,7 @@
 
   <footer class="help-footer">
     <a href="index.html" class="top-brand"><span class="brand-mark"><img src="ico.png?v=20261014-images" alt=""></span><span>SWAtlas</span></a>
-    <p>Signal Tools Guide<br>Radiofax · Morse · RTTY · Whisper · Smart Recorder · Space Weather</p>
+    <p>Signal Tools Guide<br>Radiofax · Morse · RTTY · SSTV · Whisper · Smart Recorder · Space Weather<br><a class="text-button" href="blog/">Blog</a></p>
   </footer>
 
   <script>

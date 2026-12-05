@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>How to record and transcribe a shortwave broadcast offline — SWAtlas</title>
+  <meta name="description" content="Capture a radio programme, retain the original audio, and prepare Whisper models for offline transcription.">
+  <link rel="canonical" href="https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SWAtlas">
+  <meta property="og:title" content="How to record and transcribe a shortwave broadcast offline — SWAtlas">
+  <meta property="og:description" content="Capture a radio programme, retain the original audio, and prepare Whisper models for offline transcription.">
+  <meta property="og:url" content="https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html">
+  <meta property="og:image" content="https://pixelbricktek.github.io/SWAtlas/field-radio.webp">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to record and transcribe a shortwave broadcast offline — SWAtlas">
+  <meta name="twitter:description" content="Capture a radio programme, retain the original audio, and prepare Whisper models for offline transcription.">
+  <meta name="twitter:image" content="https://pixelbricktek.github.io/SWAtlas/field-radio.webp">
+  <link rel="icon" type="image/png" href="../ico.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261206">
+  <link rel="stylesheet" href="blog.css?v=20261206">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html#article",
+      "url": "https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html",
+      "mainEntityOfPage": "https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html",
+      "headline": "How to record and transcribe a shortwave broadcast offline",
+      "description": "Capture a radio programme, retain the original audio, and prepare Whisper models for offline transcription.",
+      "datePublished": "2026-12-06",
+      "inLanguage": "en",
+      "articleSection": "Signal Tools",
+      "image": "https://pixelbricktek.github.io/SWAtlas/field-radio.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "PixelBrick",
+        "url": "https://pixelbricktek.github.io/SWAtlas/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PixelBrick",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pixelbricktek.github.io/SWAtlas/ico.png"
+        }
+      },
+      "isPartOf": {
+        "@id": "https://pixelbricktek.github.io/SWAtlas/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SWAtlas",
+          "item": "https://pixelbricktek.github.io/SWAtlas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://pixelbricktek.github.io/SWAtlas/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to record and transcribe a shortwave broadcast offline",
+          "item": "https://pixelbricktek.github.io/SWAtlas/blog/transcribe-shortwave-offline.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="blog-page">
+  <a class="help-skip-link" href="#main-content">Skip to content</a>
+  <header class="top-anchor-bar blog-bar">
+    <div class="top-anchor-inner">
+      <a href="../index.html" class="top-brand" aria-label="SWAtlas home">
+        <span class="brand-mark"><img src="../ico.png" alt="" width="34" height="34"></span>
+        <span>SWAtlas</span>
+      </a>
+      <nav class="blog-nav" aria-label="Primary navigation">
+        <a href="../index.html#signal-tools" class="top-anchor-link">Signal Tools</a>
+        <a href="index.html" class="top-anchor-link">Blog</a>
+        <a href="https://apps.apple.com/app/swatlas-shortwave-explorer/id6761421523" class="download-link">App Store</a>
+      </nav>
+    </div>
+  </header>
+  <main class="blog-main" id="main-content">
+    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">SWAtlas</a><span aria-hidden="true">/</span><a href="index.html">Blog</a>
+    </nav>
+    <article class="blog-post">
+      <header class="blog-post-intro">
+        <a href="index.html#signal-tools" class="eyebrow">Signal Tools</a>
+        <h1>How to record and transcribe a shortwave broadcast offline</h1>
+        <p>Capture a radio programme, retain the original audio, and prepare Whisper models for offline transcription.</p>
+      </header>
+      <div class="blog-post-body">
+        <p>For an offline transcription session, install the required transcription model while you are online. If you also want a translation, download the translation model for the intended languages before leaving. A clear input recording helps more than simply turning the radio volume up.</p>
+        <h2>Record a section you can verify</h2>
+        <p>Start with one news item, station identification, or programme announcement. Put the phone near the radio speaker at a moderate level and keep nearby conversation out of the recording. SWAtlas Smart Radio Recorder can retain original and enhanced audio. Use the original as a reference if noise reduction also weakens part of the voice.</p>
+        <h2>Move from audio to text</h2>
+        <p>Send the finished recording to Whisper Transcriber, or use the transcriber directly when you want text as you listen. With the models installed, you can transcribe, translate, and review the results on device. The <a href="../signaltools.html#whisper">Signal Tools guide</a> covers model selection and setup.</p>
+        <h2>Check names and numbers</h2>
+        <p>A plausible sentence can still contain a mistaken station name, frequency, or place. Compare any short passage you plan to quote with the recording. Keep the audio and your UTC log alongside the text if you want to revisit it later.</p>
+      </div>
+    </article>
+    <section class="blog-related" aria-labelledby="related-title">
+      <h2 id="related-title">Related guides</h2>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <a href="decode-sstv-iphone.html">
+            <h3>How to decode SSTV images on an iPhone</h3>
+          </a>
+        </article>
+        <article class="blog-card">
+          <a href="shortwave-listening-offline.html">
+            <h3>How to prepare for shortwave listening without internet</h3>
+          </a>
+        </article>
+      </div>
+      <a class="text-button" href="index.html">See all shortwave guides</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a href="../index.html" class="top-brand"><span class="brand-mark"><img src="../ico.png" alt="" width="34" height="34"></span><span>SWAtlas</span></a>
+    <p>© 2026 PixelBrick. All rights reserved.</p>
+    <div><a href="../signaltools.html">Signal Tools Guide</a><a href="../privacy-policy.html">Privacy Policy</a></div>
+  </footer>
+</body>
+</html>
