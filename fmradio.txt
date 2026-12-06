@@ -1,0 +1,62 @@
+SWATLAS-RADIO-HOTFIX	1	FMRADIO
+REVISION	2026-12-06-001
+Action	Country	Frequency	Station	City	Latitude	Longitude
+DELETE	Lesotho	91.000	MXXL 91.0	Maseru		
+DELETE	Lesotho	95.600	People's Choice Radio	Maseru		
+ADD	Lesotho	88.800	Mapholi FM	Mafeteng	-29.822990	27.237440
+ADD	Lesotho	90.400	Mapholi FM	Leribe	-28.871850	28.045010
+ADD	Lesotho	92.800	PC FM	Chafo (Leribe)	-28.871850	28.045010
+ADD	Lesotho	95.600	PC FM	Maseru	-29.316670	27.483330
+ADD	Lesotho	101.100	PC FM	Mokhotlong	-29.289390	29.067510
+ADD	Lesotho	102.400	LNBS Radio Lesotho	Quthing	-30.400010	27.700270
+ADD	Lesotho	102.800	Mapholi FM	Quthing	-30.400010	27.700270
+ADD	Lesotho	102.900	PC FM	Thaba-Tseka	-29.522040	28.608400
+ADD	Lesotho	103.600	DOPE FM	Roma	-29.446670	27.708060
+ADD	Lesotho	104.100	PC FM	Qacha's Nek	-30.115370	28.689360
+DELETE	Seychelles	93.600	SBC Paradise FM	Victoria		
+DELETE	Seychelles	106.200	BBC World Service	Victoria		
+ADD	Seychelles	91.500	Radyo Sesel	Fairyland	-4.733330	55.516670
+ADD	Seychelles	92.600	SBC Paradise FM	Anse Soleil	-4.750000	55.466670
+ADD	Seychelles	93.000	SBC Paradise FM	Fairyland	-4.733330	55.516670
+ADD	Seychelles	93.600	SBC Paradise FM	St Louis	-4.624130	55.444660
+ADD	Seychelles	94.200	Radyo Sesel	Anse Soleil	-4.750000	55.466670
+ADD	Seychelles	99.400	Radyo Sesel	St Louis	-4.624130	55.444660
+ADD	Seychelles	100.800	SBC Paradise FM	Pointe Cabris (Praslin)	-4.321460	55.723940
+ADD	Seychelles	102.800	RFI Afrique	Mahe	-4.676430	55.474260
+ADD	Seychelles	103.200	RFI Afrique	Pointe au Sel	-4.728340	55.524160
+ADD	Seychelles	105.200	BBC World Service	Victoria	-4.620010	55.455010
+ADD	Seychelles	105.600	BBC World Service	Pointe au Sel	-4.728340	55.524160
+ADD	Seychelles	106.200	BBC World Service	St Louis	-4.624130	55.444660
+ADD	Seychelles	106.600	Radyo Sesel	Baie Ste Anne	-4.319970	55.753380
+DELETE	Singapore	89.300	SPH Radio, Money FM	Singapore		
+DELETE	Singapore	89.700	MediaCorp Radio, Ria 897	Singapore		
+DELETE	Singapore	90.500	MediaCorp Radio, Gold 905	Singapore		
+DELETE	Singapore	91.300	SPH Radio, "One FM" (formerly "HOT FM91.3, "Radio 91.3" and "WKRZ 91.3")	Singapore		
+DELETE	Singapore	92.000	SPH Radio, "Kiss92"	Singapore		
+DELETE	Singapore	92.400	MediaCorp Radio, Symphony 924	Singapore		
+DELETE	Singapore	93.300	MediaCorp Radio, YES 933	Singapore		
+DELETE	Singapore	93.800	MediaCorp Radio, CNA938 (formerly News Radio 93.8 FM and 938LIVE and 938Now)	Singapore		
+DELETE	Singapore	94.200	MediaCorp Radio, Warna 942	Singapore		
+DELETE	Singapore	95.000	MediaCorp Radio, Class 95FM	Singapore		
+DELETE	Singapore	95.800	MediaCorp Radio, Capital 958 (Chengshi Pindao)	Singapore		
+DELETE	Singapore	96.300	SPH Radio, 96.3 Hao FM	Singapore		
+DELETE	Singapore	96.800	MediaCorp Radio, Oli 968	Singapore		
+DELETE	Singapore	97.200	MediaCorp Radio, Love 972 (Zui'ai Pindao)	Singapore		
+DELETE	Singapore	98.700	MediaCorp Radio, 987FM (formerly Perfect 10 98.7 FM)	Singapore		
+DELETE	Singapore	100.300	SPH Radio, UFM 1003 (Yi Ling Ling San)	Singapore		
+ADD	Singapore	89.300	MONEY FM 89.3	Singapore	1.289670	103.850070
+ADD	Singapore	89.700	Ria 897	Singapore	1.289670	103.850070
+ADD	Singapore	90.500	GOLD 905	Singapore	1.289670	103.850070
+ADD	Singapore	91.300	ONE FM 91.3	Singapore	1.289670	103.850070
+ADD	Singapore	92.000	Kiss92 FM	Singapore	1.289670	103.850070
+ADD	Singapore	92.400	Symphony 924	Singapore	1.289670	103.850070
+ADD	Singapore	93.300	YES 933	Singapore	1.289670	103.850070
+ADD	Singapore	93.800	CNA938	Singapore	1.289670	103.850070
+ADD	Singapore	94.200	Warna 942	Singapore	1.289670	103.850070
+ADD	Singapore	95.000	CLASS 95	Singapore	1.289670	103.850070
+ADD	Singapore	95.800	CAPITAL 958	Singapore	1.289670	103.850070
+ADD	Singapore	96.300	96.3 Hao FM	Singapore	1.289670	103.850070
+ADD	Singapore	96.800	OLI 968	Singapore	1.289670	103.850070
+ADD	Singapore	97.200	LOVE 972	Singapore	1.289670	103.850070
+ADD	Singapore	98.700	987	Singapore	1.289670	103.850070
+ADD	Singapore	100.300	UFM100.3	Singapore	1.289670	103.850070
