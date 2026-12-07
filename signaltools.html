@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f6f5f0">
   <title>Signal Tools Guide — SWAtlas</title>
-  <meta name="description" content="A beginner-friendly guide to SWAtlas Signal Tools: radio recording, space weather, Radiofax, Morse, RTTY, SSTV, and offline Whisper transcription.">
+  <meta name="description" content="A beginner-friendly guide to SWAtlas Signal Tools: radio recording, space weather, Radiofax, Morse, RTTY, SSTV, FT8, and offline Whisper transcription.">
   <link rel="canonical" href="https://pixelbricktek.github.io/SWAtlas/signaltools.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Signal Tools Guide — SWAtlas">
-  <meta property="og:description" content="Learn how to use Space Weather, Radiofax, Morse, RTTY, SSTV, Whisper Transcriber, and Smart Radio Recorder in SWAtlas.">
+  <meta property="og:description" content="Learn how to use Space Weather, Radiofax, Morse, RTTY, SSTV, FT8, Whisper Transcriber, and Smart Radio Recorder in SWAtlas.">
   <meta property="og:image" content="https://pixelbricktek.github.io/SWAtlas/og.png?v=20261014-images">
   <meta property="og:url" content="https://pixelbricktek.github.io/SWAtlas/signaltools.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Signal Tools Guide — SWAtlas">
-  <meta name="twitter:description" content="A beginner-friendly guide to all seven SWAtlas Signal Tools.">
+  <meta name="twitter:description" content="A beginner-friendly guide to all eight SWAtlas Signal Tools, including FT8 Decoder.">
   <meta name="twitter:image" content="https://pixelbricktek.github.io/SWAtlas/og.png?v=20261014-images">
   <link rel="icon" type="image/png" href="ico.png?v=20261014-images">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +26,7 @@
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "SWAtlas Signal Tools Guide",
-    "description": "A beginner-friendly guide to Space Weather, Radiofax, Morse, RTTY, SSTV, Whisper Transcriber, and Smart Radio Recorder.",
+    "description": "A beginner-friendly guide to Space Weather, Radiofax, Morse, RTTY, SSTV, FT8, Whisper Transcriber, and Smart Radio Recorder.",
     "author": {"@type": "Organization", "name": "PixelBrick"},
     "mainEntityOfPage": "https://pixelbricktek.github.io/SWAtlas/signaltools.html"
   }
@@ -52,6 +52,7 @@
           <a href="#morse">Morse</a>
           <a href="#rtty">RTTY</a>
           <a href="#sstv">SSTV</a>
+          <a href="#ft8">FT8</a>
           <a href="#whisper">Whisper</a>
           <a href="#smart-recorder">Smart Recorder</a>
           <a href="#space-weather">Space Weather</a>
@@ -66,9 +67,9 @@
     <section class="help-section-intro" aria-labelledby="choose-tool-title">
       <div>
         
-        <h1 id="choose-tool-title">Seven tools, each built for a different signal.</h1>
+        <h1 id="choose-tool-title">Eight tools, each built for a different signal.</h1>
       </div>
-      <p>Clean up noisy radio recordings, see how space weather may affect reception, receive Radiofax charts, decode Morse, RTTY, and SSTV, and turn spoken broadcasts into searchable, translated text with Whisper.</p>
+      <p>Clean up noisy radio recordings, see how space weather may affect reception, receive Radiofax charts, decode Morse, RTTY, SSTV, and FT8, and turn spoken broadcasts into searchable, translated text with Whisper.</p>
     </section>
 
     <article class="help-tool" id="radiofax" aria-labelledby="radiofax-title">
@@ -298,6 +299,51 @@
       </div>
     </article>
 
+    <article class="help-tool help-tool--reverse" id="ft8" aria-labelledby="ft8-title">
+      <figure class="help-tool-media">
+        <img src="ft8-decoder.webp" alt="SWAtlas FT8 Decoder ready to listen, with a Start Listening button and a Decoded Text area" width="1179" height="2556" loading="lazy" decoding="async">
+        <figcaption><strong>FT8 Decoder</strong></figcaption>
+      </figure>
+      <div class="help-tool-content">
+        <div class="help-tool-label">FT8</div>
+        <h2 id="ft8-title">Decode short amateur radio messages.</h2>
+        <p class="help-lead">FT8 is a digital mode used by amateur radio operators. Each message fits into a synchronized 15-second period and can carry a call sign, a grid locator, or a signal report. SWAtlas 8.6 and later can decode multiple messages from the same period when the signals are clear enough.</p>
+
+        <div class="help-simple-explanation">
+          For live reception, use a radio that can receive upper sideband (USB). SWAtlas listens through the iPhone microphone or a compatible external audio input and decodes on the device, including offline.
+        </div>
+
+        <section class="help-test-card" aria-labelledby="ft8-test-title">
+          <div class="help-test-heading">
+            <div><h3 id="ft8-test-title">Practice with an FT8 recording</h3></div>
+            <a class="help-video-button" href="https://raw.githubusercontent.com/kgoba/ft8_lib/master/test/wav/websdr_test1.wav" target="_blank" rel="noopener noreferrer">Open sample WAV <span aria-hidden="true">↗</span></a>
+          </div>
+          <p>Play the sample from the ft8_lib test collection on another device at a moderate volume. Tap Start Listening before playing it. For the closest match to a live signal, start playback on a 15-second clock boundary, at :00, :15, :30, or :45.</p>
+        </section>
+
+        <section class="help-copy-block" aria-labelledby="ft8-steps">
+          <h3 id="ft8-steps">Listen, review, and save a session</h3>
+          <ol class="help-step-list">
+            <li><strong>Tune your radio to an FT8 frequency in USB mode.</strong> On the 20-meter band, 14.074 MHz is a common dial frequency. Keep the tuning steady while listening.</li>
+            <li><strong>Open Rig, then Signal Tools, then FT8 Decoder.</strong> Tap Start Listening and allow microphone access if prompted. Place your iPhone near the speaker or use a compatible audio connection.</li>
+            <li><strong>Wait through a few 15-second periods.</strong> Decoded Text fills with messages as the app finishes processing each period.</li>
+            <li><strong>Tap Stop Listening to review the results.</strong> Copy the messages or tap Save to FT8 Archive to keep the session on your device.</li>
+          </ol>
+        </section>
+
+        <section class="help-copy-block" aria-labelledby="ft8-readouts">
+          <h3 id="ft8-readouts">What the results mean</h3>
+          <dl class="help-readout-grid">
+            <div><dt>UTC</dt><dd>The start time of the 15-second period in which the message was received.</dd></div>
+            <div><dt>Audio frequency (Hz)</dt><dd>The pitch of the signal in the receiver’s audio. The radio dial frequency is shown in MHz on your receiver.</dd></div>
+            <div><dt>Estimated SNR</dt><dd>The signal-to-noise ratio in decibels. During weak-signal reception, negative values are common.</dd></div>
+            <div><dt>Decoded Text</dt><dd>The original digital message, which can include call signs, a location grid, or a signal report.</dd></div>
+          </dl>
+          <p>For more on FT8 timing and dial frequencies, see the <a href="https://wsjtx.github.io/wsjtx/guide-full.html" target="_blank" rel="noopener noreferrer">WSJT-X User Guide</a>.</p>
+        </section>
+      </div>
+    </article>
+
     <article class="help-tool help-tool--reverse" id="whisper" aria-labelledby="whisper-title">
       <figure class="help-tool-media help-tool-media--whisper">
         <img src="signal4.webp?v=20261014-images" alt="Whisper Transcriber preparing its on-device model before transcription" width="1179" height="2556" loading="lazy" decoding="async">
@@ -418,6 +464,11 @@
           <p>Use it to receive still pictures from an SSTV transmission, including signals from amateur stations or satellites.</p>
         </article>
         <article class="help-compare-card">
+          <span>FT8</span>
+          <h3>Digital tone bursts → short messages</h3>
+          <p>Use it to read call signs, grid locators, and reports from weak-signal amateur radio contacts.</p>
+        </article>
+        <article class="help-compare-card">
           <span>WHISPER</span>
           <h3>Spoken broadcast &rarr; transcript + translation</h3>
           <p>Use it to understand voice broadcasts in another language and keep both versions in your archive.</p>
@@ -458,6 +509,10 @@
           <p>Check that the decoder matches the sender’s mode and listen from before the opening tones. Use a steady, undistorted audio level. Fading or a late start can leave gaps in the received image.</p>
         </details>
         <details>
+          <summary>FT8 tones are audible, but the decoded text is empty.</summary>
+          <p>Check that your radio is set to USB and that your iPhone’s clock is set automatically. Use a steady volume without distortion, leave room around the tones in the radio’s receive filter, and let the decoder listen for a few complete 15-second periods.</p>
+        </details>
+        <details>
           <summary>Automatic detection keeps changing.</summary>
           <p>The tool may be hearing several signals at once. Narrow the radio filter if available, tune so the wanted signal is strongest, and lower the volume if the speaker sounds harsh or clipped.</p>
         </details>
@@ -475,7 +530,7 @@
 
   <footer class="help-footer">
     <a href="index.html" class="top-brand"><span class="brand-mark"><img src="ico.png?v=20261014-images" alt=""></span><span>SWAtlas</span></a>
-    <p>Signal Tools Guide<br>Radiofax · Morse · RTTY · SSTV · Whisper · Smart Recorder · Space Weather<br><a class="text-button" href="blog/">Blog</a></p>
+    <p>Signal Tools Guide<br>Radiofax · Morse · RTTY · SSTV · FT8 · Whisper · Smart Recorder · Space Weather<br><a class="text-button" href="blog/">Blog</a></p>
   </footer>
 
   <script>
