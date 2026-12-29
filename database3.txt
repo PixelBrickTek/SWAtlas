@@ -1,4 +1,4 @@
-B26 Shortwave Frequecy List  December 26 2026,  0500 UTC   Day 1 = Sunday
+B26 Shortwave Frequecy List  December 27 2026,  2300 UTC   Day 1 = Sunday
 kHz           Time(UTC)       ITU Station                Lang. Location    Days 
 +-------------+---------+-----+---+------------------------+---+-----------+----
 
@@ -1794,7 +1794,6 @@ kHz           Time(UTC)       ITU Station                Lang. Location    Days
 6100          1900-1957       CHN CHINA RADIO INTERNATIONA Rus Beijing 572 1-7  
 6100          2000-2200       CHN CHINA RADIO INTERNATIONA Ara Xianyang 59 1-7  
 6100          2200-2257       CHN CHINA RADIO INTERNATIONA Chi Kunming-Ann 1-7  
-6100          2200-2300       CHN CHINA RADIO INTERNATIONA Spa Beijing 572 1-7  
 6100          2300-0057       CHN CHINA RADIO INTERNATIONA Por Beijing 572 1-7  
 6100          2330-0027       CHN CHINA RADIO INTERNATIONA Sin Kunming-Ann 1-7  
 6105          0900-1000       TWN R.TAIWAN INT.            Hak Kouhu       1-7  
@@ -3245,15 +3244,16 @@ kHz           Time(UTC)       ITU Station                Lang. Location    Days
 9710          1700-1720       CVA VATICAN RADIO            Bel Santa Maria 1-7  
 9710          1740-1800       CVA VATICAN RADIO            Ukr Santa Maria 1-7  
 9715          1030-1058       TWN R.TAIWAN INT.            Kor Paochung    1-7  
-9720          1300-1400       ALS World Christian Broadc.K Chi Anchor Poin 1-7  
-9720          1500-1600       ALS World Christian Broadc.K Chi Anchor Poin 1-7  
 9720          1200-1227       CHN CHINA RADIO INTERNATIONA Fil Nanning 954 1-7  
 9720          1500-1557       TKS CHINA RADIO INTERNATIONA Eng Urumqi Hutu 1-7  
 9720          2030-2100       TKS CHINA RADIO INTERNATIONA Bul Urumqi Hutu 1-7  
+9720          2200-2300       TKS CHINA RADIO INTERNATIONA Spa Kashi-Saiba 1-7  
 9720          2300-2357       CHN CHINA RADIO INTERNATIONA Jpn Xianyang 59 1-7  
 9720          0000-0600       CHN CNR 2-China Business Rad Chi Baoji-Xinji 1-7  
 9720          0600-0900       CHN CNR 2-China Business Rad Chi Baoji-Xinji 5-3  
 9720          0900-1000       CHN CNR 2-China Business Rad Chi Baoji-Xinji 1-7  
+9720          1300-1400       ALS World Christian Broadc.K Chi Anchor Poin 1-7  
+9720          1500-1600       ALS World Christian Broadc.K Chi Anchor Poin 1-7  
 9720          1700-1757       ROU R.ROMANIA INT. DRM xHE E Fre SNR Tiganes 1-7  
 9720          0300-0357       ROU R.ROMANIA INT.           Spa Tiganesti   1-7  
 9720          1100-1200       ALS World Christian Broadc.K Kor Anchor Poin 1-7  
